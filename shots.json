@@ -1,0 +1,6 @@
+[
+  { "name": "1-flight.png", "query": "?scene=flight&seed=7" },
+  { "name": "2-title.png", "query": "?scene=title&seed=7" },
+  { "name": "3-flight2.png", "query": "?scene=flight2&seed=7" },
+  { "name": "4-gameover.png", "query": "?scene=gameover&seed=7" }
+]
